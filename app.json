@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "AR App",
+    "slug": "ar-app",
+    "jsEngine": "jsc",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/loog0012.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/loog0012.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },    
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.AR",
+      "permissions": ["CAMERA"],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/loog0012.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/loog0012.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "e2d3a98f-38b0-4206-bf08-86065d0654eb"
+      }
+    }
+  }
+}
